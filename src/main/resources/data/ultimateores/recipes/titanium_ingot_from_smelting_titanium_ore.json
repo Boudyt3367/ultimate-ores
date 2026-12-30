@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "ingredient": {
+    "item": "ultimateores:titanium_ore"
+  },
+  "result": "ultimateores:titanium_ingot",
+  "experience": 1.0,
+  "cookingtime": 200
+}

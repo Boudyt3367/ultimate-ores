@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "ingredient": {
+    "item": "ultimateores:sapphire_ore"
+  },
+  "result": "ultimateores:sapphire",
+  "experience": 1.0,
+  "cookingtime": 200
+}

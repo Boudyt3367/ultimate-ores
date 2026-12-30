@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    " M ",
+    "XMX",
+    " W "
+  ],
+  "key": {
+    "M": {
+      "item": "ultimateores:sapphire"
+    },
+    "X": {
+      "item": "minecraft:snowball"
+    },
+    "W": {
+      "item": "ultimateores:sapphire_sword"
+    }
+  },
+  "result": {
+    "item": "ultimateores:sapphire_spear"
+  }
+}

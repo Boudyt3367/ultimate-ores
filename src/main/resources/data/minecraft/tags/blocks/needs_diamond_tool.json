@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "ultimateores:titanium_ore",
+    "ultimateores:deepslate_titanium_ore",
+    "ultimateores:mythril_ore",
+    "ultimateores:deepslate_mythril_ore"
+  ]
+}

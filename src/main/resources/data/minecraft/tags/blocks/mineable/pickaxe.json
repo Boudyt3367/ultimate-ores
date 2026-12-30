@@ -1,0 +1,15 @@
+{
+  "replace": false,
+  "values": [
+    "ultimateores:ruby_ore",
+    "ultimateores:deepslate_ruby_ore",
+    "ultimateores:sapphire_ore",
+    "ultimateores:deepslate_sapphire_ore",
+    "ultimateores:amethyst_ore",
+    "ultimateores:deepslate_amethyst_ore",
+    "ultimateores:titanium_ore",
+    "ultimateores:deepslate_titanium_ore",
+    "ultimateores:mythril_ore",
+    "ultimateores:deepslate_mythril_ore"
+  ]
+}

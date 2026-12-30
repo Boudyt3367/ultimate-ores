@@ -1,0 +1,65 @@
+{
+  "fire_burst": {
+    "subtitle": "subtitles.ultimateores.fire_burst",
+    "sounds": [
+      {
+        "name": "minecraft:item.firecharge.use",
+        "type": "event"
+      }
+    ]
+  },
+  "ice_throw": {
+    "subtitle": "subtitles.ultimateores.ice_throw",
+    "sounds": [
+      {
+        "name": "minecraft:entity.snowball.throw",
+        "type": "event"
+      }
+    ]
+  },
+  "ice_hit": {
+    "subtitle": "subtitles.ultimateores.ice_hit",
+    "sounds": [
+      {
+        "name": "minecraft:block.glass.break",
+        "type": "event"
+      }
+    ]
+  },
+  "magic_cast": {
+    "subtitle": "subtitles.ultimateores.magic_cast",
+    "sounds": [
+      {
+        "name": "minecraft:entity.illusioner.cast_spell",
+        "type": "event"
+      }
+    ]
+  },
+  "magic_blast": {
+    "subtitle": "subtitles.ultimateores.magic_blast",
+    "sounds": [
+      {
+        "name": "minecraft:entity.dragon_fireball.explode",
+        "type": "event"
+      }
+    ]
+  },
+  "shockwave": {
+    "subtitle": "subtitles.ultimateores.shockwave",
+    "sounds": [
+      {
+        "name": "minecraft:entity.generic.explode",
+        "type": "event"
+      }
+    ]
+  },
+  "dash": {
+    "subtitle": "subtitles.ultimateores.dash",
+    "sounds": [
+      {
+        "name": "minecraft:entity.player.attack.sweep",
+        "type": "event"
+      }
+    ]
+  }
+}

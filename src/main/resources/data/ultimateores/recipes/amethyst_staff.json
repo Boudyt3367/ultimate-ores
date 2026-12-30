@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    " M ",
+    "XMX",
+    " W "
+  ],
+  "key": {
+    "M": {
+      "item": "ultimateores:amethyst_gem"
+    },
+    "X": {
+      "item": "minecraft:ender_pearl"
+    },
+    "W": {
+      "item": "ultimateores:amethyst_sword"
+    }
+  },
+  "result": {
+    "item": "ultimateores:amethyst_staff"
+  }
+}

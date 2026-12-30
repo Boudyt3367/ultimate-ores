@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:blasting",
+  "category": "misc",
+  "ingredient": {
+    "item": "ultimateores:deepslate_sapphire_ore"
+  },
+  "result": "ultimateores:sapphire",
+  "experience": 1.0,
+  "cookingtime": 100
+}

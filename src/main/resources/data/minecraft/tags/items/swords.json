@@ -1,0 +1,15 @@
+{
+  "replace": false,
+  "values": [
+    "ultimateores:ruby_sword",
+    "ultimateores:sapphire_sword",
+    "ultimateores:amethyst_sword",
+    "ultimateores:titanium_sword",
+    "ultimateores:mythril_sword",
+    "ultimateores:ruby_greatsword",
+    "ultimateores:sapphire_spear",
+    "ultimateores:amethyst_staff",
+    "ultimateores:titanium_hammer",
+    "ultimateores:mythril_blade"
+  ]
+}

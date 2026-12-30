@@ -1,0 +1,28 @@
+{
+  "parent": "forge:item/default",
+  "loader": "forge:separate_transforms",
+  "gui_light": "front",
+  "base": {
+    "parent": "ultimateores:item/mythril_blade_3d"
+  },
+  "perspectives": {
+    "gui": {
+      "parent": "minecraft:item/generated",
+      "textures": {
+        "layer0": "ultimateores:item/mythril_blade"
+      }
+    },
+    "ground": {
+      "parent": "minecraft:item/generated",
+      "textures": {
+        "layer0": "ultimateores:item/mythril_blade"
+      }
+    },
+    "fixed": {
+      "parent": "minecraft:item/generated",
+      "textures": {
+        "layer0": "ultimateores:item/mythril_blade"
+      }
+    }
+  }
+}

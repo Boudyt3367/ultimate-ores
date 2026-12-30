@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "MMM",
+    "MWM",
+    " S "
+  ],
+  "key": {
+    "M": {
+      "item": "ultimateores:titanium_ingot"
+    },
+    "W": {
+      "item": "ultimateores:titanium_sword"
+    },
+    "S": {
+      "item": "minecraft:stick"
+    }
+  },
+  "result": {
+    "item": "ultimateores:titanium_hammer"
+  }
+}

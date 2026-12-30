@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "ingredient": {
+    "item": "ultimateores:raw_mythril"
+  },
+  "result": "ultimateores:mythril_ingot",
+  "experience": 1.0,
+  "cookingtime": 200
+}
